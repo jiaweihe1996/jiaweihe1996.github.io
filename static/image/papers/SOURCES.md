@@ -1,6 +1,6 @@
 # Publication media
 
-Downloaded on 2026-09-28 from the papers or their authors' project pages. Figures
+Downloaded from the papers or their authors' project pages. Figures
 are stored locally as WebP, at up to 1000 pixels wide, with the complete figure
 preserved. Transparent sources must be composited onto opaque white before
 resizing or converting to RGB; dropping alpha directly can turn the background
@@ -8,6 +8,7 @@ black. DA-Nav was re-exported this way from its original RGBA PNG.
 
 | File | Paper | Original source |
 | --- | --- | --- |
+| `quadarm-vla.webp` | QuadArm-VLA | [Author project teaser](https://quadarm-vla.site/images/teaser.png), resized and composited onto white |
 | `adaocc.webp` | AdaOcc | Figure 1 cropped from page 2 of the user-provided NeurIPS 2026 camera-ready PDF, which was removed after rendering; excluding caption and body text; rendered on opaque white |
 | `jepa-wam.webp` | JEPA-WAM | [Figure 1: overview and performance](https://arxiv.org/html/2608.09381v1/teasor.png) from the arXiv HTML version, composited onto opaque white |
 | `robotracer.webp` | RoboTracer | [Figure 1, arXiv v4](https://arxiv.org/html/2512.13660v4/motivation.png), also on the [author project page](https://zhoues.github.io/RoboTracer/) |
@@ -31,5 +32,4 @@ black. DA-Nav was re-exported this way from its original RGBA PNG.
 | `dcd.webp` | Densely Constrained Depth Estimator for Monocular 3D Object Detection | Figure 2 cropped from page 5 of the [ECCV 2022 paper](https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136690708.pdf), excluding surrounding text and caption |
 | `gmtracker-cvpr.webp` | Learnable Graph Matching: Incorporating Graph Partitioning with Deep Feature Learning for Multiple Object Tracking | Figure 1 cropped from page 1 of the [CVPR 2021 paper](https://openaccess.thecvf.com/content/CVPR2021/papers/He_Learnable_Graph_Matching_Incorporating_Graph_Partitioning_With_Deep_Feature_Learning_CVPR_2021_paper.pdf), distinct from the TPAMI figure |
 
-The DexVLG entry displays the static teaser `dexvlg.webp`, with a link to view
-the full-size image.
+The DexVLG entry displays the static teaser `dexvlg.webp` and links to the paper.
