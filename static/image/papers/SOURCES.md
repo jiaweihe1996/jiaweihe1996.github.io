@@ -9,6 +9,7 @@ black. DA-Nav was re-exported this way from its original RGBA PNG.
 | File | Paper | Original source |
 | --- | --- | --- |
 | `quadarm-vla.webp` | QuadArm-VLA | [Author project teaser](https://quadarm-vla.site/images/teaser.png), resized and composited onto white |
+| `navbrain-vln.webp` | NavBrain-VLN | Figure 1 cropped from page 1 of the [technical report](https://xyz-eai.com/static/file/Navbrain_V3.pdf), excluding the caption |
 | `adaocc.webp` | AdaOcc | Figure 1 cropped from page 2 of the user-provided NeurIPS 2026 camera-ready PDF, which was removed after rendering; excluding caption and body text; rendered on opaque white |
 | `jepa-wam.webp` | JEPA-WAM | [Figure 1: overview and performance](https://arxiv.org/html/2608.09381v1/teasor.png) from the arXiv HTML version, composited onto opaque white |
 | `robotracer.webp` | RoboTracer | [Figure 1, arXiv v4](https://arxiv.org/html/2512.13660v4/motivation.png), also on the [author project page](https://zhoues.github.io/RoboTracer/) |
